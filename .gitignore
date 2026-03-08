@@ -1,0 +1,4 @@
+.github/
+backend/files/
+.venv
+__pycache__
