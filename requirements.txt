@@ -1,0 +1,15 @@
+pyserial
+#adafruit-circuitpython-max30102
+numpy
+heartpy
+scipy
+pandas
+openpyxl
+scikit-learn
+google-generativeai
+matplotlib 
+seaborn
+fpdf
+fastapi
+uvicorn
+win10toast
